@@ -3,7 +3,7 @@ channels:
 - defaults
 - conda-forge
 dependencies:
-- python=3.8
+#- python=3.8
 - pip
 #- patchelf
 - pip:
@@ -12,12 +12,12 @@ dependencies:
     - gymnasium
     - mujoco-py
     - tap
-    - matplotlib==3.3.4
-    - torch==1.9.1+cu111
-    - typed-argument-parser
+    - matplotlib
+    - torch
+    - tap
     - git+https://github.com/Farama-Foundation/d4rl@f2a05c0d66722499bf8031b094d9af3aea7c372b#egg=d4rl
-    - scikit-image==0.17.2
-    - scikit-video==1.1.11
+    - scikit-image
+    - scikit-video
     - gitpython
     - einops
     - ffmpeg
@@ -26,11 +26,11 @@ dependencies:
     - tqdm
     - pandas
     - wandb
-    - flax >= 0.3.5
-    - jax <= 0.2.21
-    - ray==2.0.0
+    - flax
+    - jax
+    - ray
     - crcmod # for fast gsutil rsync on large files
     - google-api-python-client
     - cryptography
     - git+https://github.com/JannerM/doodad.git@janner
-    - gdown>=4.6.0
+    - gdown
