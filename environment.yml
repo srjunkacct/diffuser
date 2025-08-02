@@ -11,6 +11,7 @@ dependencies:
     - numpy
     - gymnasium
     - mujoco-py
+    - tap
     - matplotlib==3.3.4
     - torch==1.9.1+cu111
     - typed-argument-parser
