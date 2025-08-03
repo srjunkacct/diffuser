@@ -3,7 +3,7 @@ import importlib
 import random
 import numpy as np
 import torch
-from tap import Tap
+from tap import TAP
 import pdb
 
 from .serialization import mkdir
@@ -39,7 +39,7 @@ def lazy_fstring(template, args):
     ## https://stackoverflow.com/a/53671539
     return eval(f"f'{template}'")
 
-class Parser(Tap):
+class Parser(TAP):
 
     def save(self):
         fullpath = os.path.join(self.savepath, 'args.json')
