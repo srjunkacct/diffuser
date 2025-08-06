@@ -1,7 +1,8 @@
 import os
 import collections
 import numpy as np
-import gym
+import gymnasium
+import gymnasium_robotics
 import pdb
 
 from contextlib import (
@@ -22,7 +23,7 @@ def suppress_output():
 
 with suppress_output():
     ## d4rl prints out a variety of warnings
-    import d4rl
+    import diffuser.datasets.d4rl
 
 #-----------------------------------------------------------------------------#
 #-------------------------------- general api --------------------------------#
@@ -33,7 +34,7 @@ def load_environment(name):
         ## name is already an environment
         return name
     with suppress_output():
-        wrapped_env = gym.make(name)
+        wrapped_env = gymnasium.make(name)
     env = wrapped_env.unwrapped
     env.max_episode_steps = wrapped_env._max_episode_steps
     env.name = name

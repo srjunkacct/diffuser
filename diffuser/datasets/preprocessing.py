@@ -1,10 +1,11 @@
-import gym
+import gymnasium
+import gymnasium_robotics
 import numpy as np
 import einops
 from scipy.spatial.transform import Rotation as R
 import pdb
 
-from .d4rl import load_environment
+from diffuser.datasets.d4rl import load_environment
 
 #-----------------------------------------------------------------------------#
 #-------------------------------- general api --------------------------------#

@@ -7,7 +7,8 @@ else:
 sys.path.append(module_path)
 import diffuser
 
-from diffuser import sampling, utils
+from diffuser import sampling
+from diffuser import utils
 
 
 #-----------------------------------------------------------------------------#
